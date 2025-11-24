@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>golacki.pl</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Font -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">golacki.pl</div>
+        <nav class="main-nav">
+          <a href="#about">About</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#journey">Journey</a>
+          <a href="#sections">Sections</a>
+          <a href="#contact" class="contact-link">Contact</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ABOUT / HERO SLIDE -->
+      <section id="about" class="section slide">
+        <div class="container">
+          <div class="section-inner hero-inner">
+            <div class="section-text">
+              <p class="eyebrow">Medical doctor · Researcher · Medtech</p>
+              <h1>Pushing boundaries in cardiology &amp; AI-driven surgery.</h1>
+              <p class="hero-subtitle">
+                Combining pediatric cardiac surgery, clinical research and
+                digital tools to improve decision-making and patient care.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#journey" class="btn primary">View my journey</a>
+                <a href="#sections" class="btn ghost">Publications</a>
+              </div>
+            </div>
+
+            <div class="section-media hero-media">
+              <div class="hero-orbit">
+                <div class="hero-orbit-ring hero-orbit-ring--outer"></div>
+                <div class="hero-orbit-ring hero-orbit-ring--inner"></div>
+                <div class="hero-orbit-dot"></div>
+                <div class="hero-orbit-card">
+                  <p class="hero-orbit-label">Case projects</p>
+                  <p class="hero-orbit-value">Hybrid CHD · VR · AI</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATES SLIDE -->
+      <section id="certificates" class="section slide">
+        <div class="container">
+          <div class="section-inner">
+            <div class="section-header">
+              <h2>Certificates</h2>
+              <p>
+                Key clinical, research and regulatory qualifications shown as
+                continuous cards.
+              </p>
+            </div>
+
+            <div class="section-layout section-layout-left">
+              <div class="section-text">
+                <ul class="bullet-list">
+                  <li>Clinical trials &amp; ICH-GCP competence.</li>
+                  <li>Regulatory and data management training.</li>
+                  <li>Hands-on skills bridging clinic and medtech.</li>
+                </ul>
+              </div>
+
+              <div class="section-media">
+                <div class="cert-track-wrapper">
+                  <div class="cert-track">
+                    <!-- KAŻDA KARTA CERTYFIKATU -->
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>ICH-GCP (R3)</h3>
+                          <p>Good Clinical Practice · investigator level.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Provider: EMA / accredited course.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Clinical Trials · CTA</h3>
+                          <p>Protocol design, submission and oversight.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Focus: EU CTR, CTIS, ethics committees.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Data Management</h3>
+                          <p>eCRF, CDISC basics, data integrity &amp; QA.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Clinical data flows and cleaning strategies.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Medical Writing</h3>
+                          <p>Protocols, CSRs, manuscripts, lay summaries.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Bridging evidence to real-world practice.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Imaging &amp; AI</h3>
+                          <p>Advanced imaging, segmentation, AI workflows.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Cardiac CT/MR and 3D planning basics.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Paediatric ACLS</h3>
+                          <p>Advanced life support in pediatric patients.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Simulation-based high-fidelity training.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <!-- Duplikaty do płynnej pętli -->
+                    <article class="cert-card clone">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>ICH-GCP (R3)</h3>
+                          <p>Good Clinical Practice · investigator level.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Provider: EMA / accredited course.</p>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="cert-card clone">
+                      <div class="cert-card-inner">
+                        <div class="cert-face cert-front">
+                          <h3>Clinical Trials · CTA</h3>
+                          <p>Protocol design, submission and oversight.</p>
+                        </div>
+                        <div class="cert-face cert-back">
+                          <p class="cert-title">Certificate preview</p>
+                          <p>Focus: EU CTR, CTIS, ethics committees.</p>
+                        </div>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+                <p class="cert-hint">
+                  Tap a card to flip and preview details.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- JOURNEY SLIDE -->
+      <section id="journey" class="section slide">
+        <div class="container">
+          <div class="section-inner">
+            <div class="section-header section-header-center">
+              <h2>Journey</h2>
+              <p>
+                From biology &amp; pharmacy → pediatric cardiac surgery →
+                medtech AI.
+              </p>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-content align-right">
+                  <h3>Foundations</h3>
+                  <p>
+                    MSc in Biology &amp; Pharmacy – building a translational
+                    bridge between basic science and clinic.
+                  </p>
+                </div>
+                <div class="timeline-center">
+                  <span class="timeline-dot"></span>
+                  <span class="timeline-line"></span>
+                </div>
+                <div class="timeline-empty"></div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-empty"></div>
+                <div class="timeline-center">
+                  <span class="timeline-dot"></span>
+                  <span class="timeline-line"></span>
+                </div>
+                <div class="timeline-content align-left">
+                  <h3>Pediatric cardiac surgery</h3>
+                  <p>
+                    Experience in pediatric cardiac surgery, hybrid
+                    interventions and peri-operative care.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-content align-right">
+                  <h3>Medtech &amp; AI</h3>
+                  <p>
+                    Building tools that combine VR, AI and clinical data to
+                    support teams and families in complex CHD.
+                  </p>
+                </div>
+                <div class="timeline-center">
+                  <span class="timeline-dot"></span>
+                </div>
+                <div class="timeline-empty"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTIONS / PUBLICATIONS SLIDE -->
+      <section id="sections" class="section slide">
+        <div class="container">
+          <div class="section-inner">
+            <div class="section-header">
+              <h2>Sections · Publications</h2>
+              <p>
+                Selected and planned scientific work, with journal and impact
+                factor.
+              </p>
+            </div>
+
+            <div class="pub-grid">
+              <article class="pub-card">
+                <h3>Melody valve in mitral position</h3>
+                <p class="pub-meta">
+                  Kardiochirurgia i Torakochirurgia Polska · IF 0.9 ·
+                  Case &amp; review
+                </p>
+              </article>
+
+              <article class="pub-card">
+                <h3>Hybrid strategy in complex CHD</h3>
+                <p class="pub-meta">
+                  Journal of Thoracic and Cardiovascular Surgery · IF 4.8 ·
+                  Original research (in preparation)
+                </p>
+              </article>
+
+              <article class="pub-card">
+                <h3>AI-assisted planning for pediatric surgery</h3>
+                <p class="pub-meta">
+                  Frontiers in Cardiovascular Medicine · IF 3.5 · Methods &amp;
+                  concept
+                </p>
+              </article>
+
+              <article class="pub-card">
+                <h3>Digital tools in peri-operative care</h3>
+                <p class="pub-meta">
+                  European Journal of Pediatrics · IF 3.0 · Narrative review
+                </p>
+              </article>
+
+              <article class="pub-card">
+                <h3>VR &amp; 3D printing for CHD</h3>
+                <p class="pub-meta">
+                  Interactive Cardiovascular and Thoracic Surgery · IF 2.3 ·
+                  Original research (planned)
+                </p>
+              </article>
+
+              <article class="pub-card">
+                <h3>Decision-support for CHD surgery</h3>
+                <p class="pub-meta">
+                  To be defined · AI-driven decision support models.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SLIDE -->
+      <section id="contact" class="section slide">
+        <div class="container">
+          <div class="section-inner">
+            <div class="section-header">
+              <h2>Contact</h2>
+              <p>Let’s collaborate on clinical, research or medtech projects.</p>
+            </div>
+
+            <div class="section-layout section-layout-left">
+              <div class="section-text">
+                <form class="contact-form">
+                  <div class="form-row">
+                    <input type="text" name="name" placeholder="Name" />
+                    <input type="email" name="email" placeholder="Email" />
+                  </div>
+                  <textarea
+                    name="message"
+                    rows="5"
+                    placeholder="Your message"
+                  ></textarea>
+                  <button type="submit" class="btn primary">
+                    Send message
+                  </button>
+                </form>
+
+                <p class="contact-alt">
+                  Or connect on
+                  <a href="#" target="_blank" rel="noreferrer">LinkedIn</a>,
+                  <a href="#" target="_blank" rel="noreferrer">ResearchGate</a>
+                  or <a href="mailto:hello@golacki.pl">email</a>.
+                </p>
+              </div>
+
+              <div class="section-media contact-media">
+                <div class="mail-orbit">
+                  <div class="mail-glow"></div>
+                  <div class="mail-icon">
+                    <div class="mail-envelope"></div>
+                    <div class="mail-flap"></div>
+                  </div>
+                  <div class="mail-dot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        © <span id="year"></span> golacki.pl
+      </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="to-top" aria-label="Back to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
